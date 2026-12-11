@@ -330,23 +330,23 @@ export class CompanyListComponent {
 		event.preventDefault();
 	}
 
-	sortData(type, evt) {
-		evt.preventDefault()
-		this.searchData['namesort'] = type;
-		if (this.searchData['namesort'] === type) {
-			if (this.searchData['ascdesc'] === "1")
-				this.searchData['ascdesc'] = "2"
-			else
-				this.searchData['ascdesc'] = "1"
-		}
-
-		else
-			this.searchData['ascdesc'] = "1"
-
-		this.curPage = 1
-		this.MyfetchData(this.curPage);
-
+	sortData(type, evt?: Event) {
+	if (evt) {
+		evt.preventDefault();
 	}
+	this.searchData['namesort'] = type;
+	if (this.searchData['namesort'] === type) {
+		if (this.searchData['ascdesc'] === "1")
+			this.searchData['ascdesc'] = "2";
+		else
+			this.searchData['ascdesc'] = "1";
+	} else {
+		this.searchData['ascdesc'] = "1";
+	}
+
+	this.curPage = 1;
+	this.MyfetchData(this.curPage);
+}
 
 
 

@@ -71,7 +71,7 @@ export class UserListComponent {
 
 	numbers: Array<any> = [];
 
-	searchData = { username: '', name: '', email: '' };
+	searchData = { role_name: '', username: '', name: '', email: '' };
 
 	modalRef: BsModalRef;
 

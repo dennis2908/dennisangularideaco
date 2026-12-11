@@ -15,6 +15,8 @@ yarn start
 
 Docker install :
 
+docker compose up -d --build
+
 
 ```
 Username : dennis, password : dennisdennis, role : admin
